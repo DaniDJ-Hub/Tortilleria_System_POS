@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Logo Xavi Comercializadora">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="44" fill="url(#logoGradient)" />
+  <circle cx="50" cy="50" r="47" fill="none" stroke="#14532b" stroke-width="3" />
+  <text x="50" y="50" text-anchor="middle" dominant-baseline="central"
+    font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="48" fill="#ffffff">X</text>
+</svg>

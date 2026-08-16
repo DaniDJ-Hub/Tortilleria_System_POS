@@ -1,0 +1,60 @@
+{
+  "system": {
+    "businessName": "Tortillería El Maíz Dorado",
+    "products": [
+      {
+        "id": 1,
+        "name": "Tortilla de Maíz",
+        "price": 22,
+        "saleType": "kg",
+        "emoji": "🫓",
+        "color": "amber",
+        "branches": [
+          "Sucursal 1"
+        ],
+        "stocks": {}
+      },
+      {
+        "id": 2,
+        "name": "Queso Fresco",
+        "price": 45,
+        "saleType": "pieza",
+        "emoji": "🧀",
+        "color": "yellow",
+        "branches": [
+          "Sucursal 1"
+        ],
+        "stocks": {}
+      }
+    ],
+    "users": [
+      {
+        "id": 1,
+        "username": "Admin",
+        "password": "Admin",
+        "role": "admin",
+        "branch": "Todas"
+      },
+      {
+        "id": 2,
+        "username": "sucursal uno",
+        "password": "1234",
+        "role": "empleado",
+        "branch": "Sucursal 1"
+      }
+    ],
+    "inventory": {
+      "Sucursal 1": {
+        "maseca": 5,
+        "blanca": 5,
+        "amarilla": 5,
+        "fardo": 5,
+        "yieldRemainingKg": 820
+      }
+    },
+    "weeklyHistory": [],
+    "branch_aliases": {}
+  },
+  "sales": [],
+  "stockEntries": []
+}
