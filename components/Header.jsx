@@ -43,7 +43,7 @@ export default function Header({ onLogout }) {
 
   return (
     <>
-      <header className="bg-gradient-to-r from-amber-600 to-orange-500 dark:from-amber-800 dark:to-orange-700 text-white shadow-lg shrink-0 no-print">
+      <header className="bg-gradient-to-r from-teal-600 to-emerald-600 dark:from-teal-800 dark:to-emerald-800 text-white shadow-lg shrink-0 no-print">
         <div className="max-w-7xl mx-auto px-4 py-3 sm:py-4">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-0">
             <div className="flex items-center gap-3 w-full sm:w-auto justify-center sm:justify-start">
@@ -60,7 +60,7 @@ export default function Header({ onLogout }) {
                 <p className="text-sm sm:text-xl font-bold">{timeStr}</p>
               </div>
               <div className="border-l border-white/30 pl-4 flex flex-col items-end shrink-0">
-                <span className={`font-bold text-xs sm:text-sm px-3 py-1 rounded-full mb-1 ${isAdmin ? 'bg-amber-800 text-white' : 'bg-white/20'}`}>
+                <span className={`font-bold text-xs sm:text-sm px-3 py-1 rounded-full mb-1 ${isAdmin ? 'bg-teal-900 text-white' : 'bg-white/20'}`}>
                   {currentUser?.username}
                 </span>
                 {!isAdmin && (
