@@ -94,6 +94,5 @@ data/db.json           "Base de datos" en JSON — productos, usuarios,
   igual que en el proyecto original; `lib/tailwind-safelist.js` existe solo
   para que el compilador de Tailwind genere esas clases (nunca se importa
   en ningún componente, es puro "safelist").
-- El logo y las imágenes de producto se siguen sirviendo desde Supabase
-  Storage tal como en el original — no se movieron a este repo.
+
 # Tortilleria_System_POS
